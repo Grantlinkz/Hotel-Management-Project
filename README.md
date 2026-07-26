@@ -533,6 +533,6 @@ This project is licensed under the ISC License - see the LICENSE file for detail
 ---
 
 **Last Updated**: December 2025
-**Maintainer**: @Grantlinkz
+**Co-Developer**: @Grantlinkz
 
 **Getting Help**: If you encounter any issues, please open an issue on GitHub with detailed information about the problem.
